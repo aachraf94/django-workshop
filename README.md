@@ -1,5 +1,10 @@
 # SkillBoost Event - Django REST Framework Workshop
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Django 5](https://img.shields.io/badge/Django%205-092E20?logo=django&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 A comprehensive Django REST API project built for the SkillBoost event workshop, demonstrating best practices in building RESTful APIs with Django.
 
 ## 📋 Project Overview
@@ -44,7 +49,8 @@ This project is a complete implementation of a Django REST API for **Project and
 1. **Clone the repository**
 
    ```bash
-   cd "git clone https://github.com/aachraf94/django-workshop.git"
+   git clone https://github.com/aachraf94/django-workshop.git
+   cd django-workshop
    ```
 
 2. **Create and activate virtual environment**
@@ -128,21 +134,6 @@ Once the server is running, access the interactive API documentation:
 - `PATCH /api/tasks/{id}/` - Partially update a task
 - `DELETE /api/tasks/{id}/` - Delete a task
 
-## 🧪 Testing
-
-Run the test suite:
-
-```bash
-python manage.py test
-```
-
-Run with coverage:
-
-```bash
-coverage run --source='.' manage.py test
-coverage report
-```
-
 ## 📖 Workshop Learning Objectives
 
 This project covers:
@@ -160,7 +151,7 @@ This project covers:
 ## 📁 Project Structure
 
 ```
-django_rest/
+django-workshop/
 ├── todo/                   # Main API app
 │   ├── migrations/
 │   ├── models.py          # Database models (User, Project, Task)
@@ -188,6 +179,7 @@ The system supports three user roles:
 
 Key settings in `settings.py`:
 
+- **SECRET_KEY**: Read from the environment, with a development-only default
 - **DEBUG**: Set to `False` in production
 - **ALLOWED_HOSTS**: Configure for production
 - **DATABASES**: Update for production database
@@ -207,15 +199,13 @@ For production deployment:
 
 ## 📝 License
 
-This project is created for educational purposes as part of the SkillBoost event workshop.
+[MIT](LICENSE). Created for educational purposes as part of the SkillBoost event workshop.
 
 ## 👥 Contributing
 
 This is a workshop project. Feel free to fork and extend it for your learning!
 
-## 📧 Contact
-
-For questions about this workshop project, please reach out during the SkillBoost event.
+A shorter version of the code is in [django-workshop-simple-code](https://github.com/aachraf94/django-workshop-simple-code).
 
 ---
 
